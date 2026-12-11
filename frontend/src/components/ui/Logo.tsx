@@ -10,7 +10,7 @@ import { tr } from "@/lib/i18n";
 
 // The brand's "paper" tone (mark color on gradient/dark surfaces). Part of the
 // logo asset itself, not the app accent system.
-const PAPER = "#FBF7FA";
+const PAPER = "#171717";
 
 /** The bare visitor mark, in currentColor. viewBox is 52x50. */
 export function VisitorMark({ size = 20, className }: { size?: number; className?: string }) {
@@ -23,23 +23,7 @@ export function VisitorMark({ size = 20, className }: { size?: number; className
       aria-hidden="true"
       className={className}
     >
-      <path d="M15.5 3L14.5 7M20.5 3L21.8 7" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" />
-      <path d="M7 40.5L5 48M32.6 40.5L35 48" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" />
-      <g transform="rotate(-5 19 24)">
-        <rect x="7.5" y="10.5" width="23" height="25" stroke="currentColor" strokeWidth="3.2" />
-        <rect x="4.7" y="7.7" width="28.6" height="30.6" stroke="currentColor" strokeWidth="1.6" />
-        <g fill="currentColor">
-          <rect x="3" y="6" width="3.4" height="3.4" rx=".8" />
-          <rect x="31.6" y="6" width="3.4" height="3.4" rx=".8" />
-          <rect x="3" y="36.6" width="3.4" height="3.4" rx=".8" />
-          <rect x="31.6" y="36.6" width="3.4" height="3.4" rx=".8" />
-        </g>
-      </g>
-      <path d="M12 30.5C16.5 24.5 22 23.5 26.5 18.5 29.5 15.2 32.5 12.2 36 9.8" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" />
-      <circle cx="38.8" cy="7.6" r="1.5" fill="currentColor" />
-      <circle cx="41.4" cy="5" r="1" fill="currentColor" />
-      <path transform="translate(38.5,31) scale(0.64)" d="M4 2l16 8-7 2-2 7z" fill="currentColor" />
-      <path d="M38.2 30.8l-2.2-1.8M40.8 28.4l-1.7-2.2" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M5 32 Q0 20 13 16 Q22 13 27 23 L29 10 Q31 1 40 4 Q45 6 44 12 L51 17 L42 21 Q41 36 28 43 Q12 48 5 32Z" fill="currentColor"/><path d="M10 26 Q21 19 31 30 Q21 40 10 26Z" fill="#FFD600"/><circle cx="39" cy="10" r="1.5" fill="#FFD600"/>
     </svg>
   );
 }
@@ -68,7 +52,7 @@ export function Logo({
   return (
     <span className={cn("flex items-center gap-2.5 text-lg font-extrabold tracking-tight", className)}>
       <LogoMark size={size} variant={variant} />
-      {variant === "light" ? <span className="text-white">{tr("ui.hycanvas")}</span> : <span className="oc-gradient-text">{tr("ui.hycanvas")}</span>}
+      {variant === "light" ? <span className="text-white">{tr("ui.hycanvas")}</span> : <span className="text-neutral-900">{tr("ui.hycanvas")}</span>}
     </span>
   );
 }
