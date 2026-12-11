@@ -12,37 +12,37 @@
 // can import it. Hex values are sRGB. Scales follow Tailwind's 50..950 steps.
 
 export const theme = {
-  name: "HyCanvas",
+  name: "Pelikano by BYPSSD",
 
   // Primary brand accent. brand-600 is the main interactive color (buttons,
   // active states); brand-500 drives focus rings. Currently: Plum.
   brand: {
-    50: "#FBEFF7",
-    100: "#F6DDEE",
-    200: "#EDBBDC",
-    300: "#E195C7",
-    400: "#CF67A8",
-    500: "#B73E88",
-    600: "#9B2C72",
-    700: "#7E2059",
-    800: "#681A49",
-    900: "#54163B",
-    950: "#3E1030",
+    50: "#FFFDE7",
+    100: "#FFF8CC",
+    200: "#FFF099",
+    300: "#FFE866",
+    400: "#FFD600",
+    500: "#C9A400",
+    600: "#806000",
+    700: "#765800",
+    800: "#604700",
+    900: "#503900",
+    950: "#302200",
   },
 
   // Secondary accent (used sparingly + as the gradient end). Currently fuchsia.
   accent: {
-    50: "#FCEAF4",
-    100: "#FAD5E9",
-    200: "#F4AFD3",
-    300: "#EE8FC2",
-    400: "#E07AB8",
-    500: "#D6409A",
-    600: "#B82F80",
-    700: "#8E2563",
-    800: "#6B1C4A",
-    900: "#4F1537",
-    950: "#350D24",
+    50: "#FFF8E1",
+    100: "#FFECB3",
+    200: "#FFE082",
+    300: "#FFD54F",
+    400: "#FFC107",
+    500: "#E0A800",
+    600: "#806000",
+    700: "#765800",
+    800: "#654900",
+    900: "#493500",
+    950: "#302200",
   },
 
   // Identity gradient stops, promoted to first-class tokens (neutral names so
@@ -51,9 +51,9 @@ export const theme = {
   // a single scale step. Currently: deep plum -> plum -> magenta.
   gradient: {
     angle: "135deg",
-    start: "#6D1E50",
+    start: "#765800",
     mid: "var(--color-brand-600)",
-    end: "#C84B9A",
+    end: "#FFD600",
   },
 
   // Dark mode for the APP CHROME only (design content is never themed; the
@@ -112,11 +112,11 @@ export const theme = {
       950: "#fbfbfc",
     },
     brand: {
-      50: "#2b1424",
-      100: "#3a1b30",
-      200: "#4e2340",
+      50: "#292300",
+      100: "#393000",
+      200: "#504400",
     },
-    brandInk: "#E195C7",
+    brandInk: "#FFE866",
   },
 
   // High-contrast mode for the APP CHROME only (F38 FR-4), an axis orthogonal
@@ -142,7 +142,7 @@ export const theme = {
         900: "#000000",
         950: "#000000",
       },
-      brandInk: "#681A49",
+      brandInk: "#604700",
     },
     dark: {
       page: "#000000",
@@ -160,7 +160,7 @@ export const theme = {
         900: "#ffffff",
         950: "#ffffff",
       },
-      brandInk: "#EDBBDC",
+      brandInk: "#FFF099",
     },
   },
 
