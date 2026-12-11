@@ -15,16 +15,7 @@ const PAPER = "#171717";
 /** The bare visitor mark, in currentColor. viewBox is 52x50. */
 export function VisitorMark({ size = 20, className }: { size?: number; className?: string }) {
   return (
-    <svg
-      width={size * 1.04}
-      height={size}
-      viewBox="0 0 52 50"
-      fill="none"
-      aria-hidden="true"
-      className={className}
-    >
-      <path d="M5 32 Q0 20 13 16 Q22 13 27 23 L29 10 Q31 1 40 4 Q45 6 44 12 L51 17 L42 21 Q41 36 28 43 Q12 48 5 32Z" fill="currentColor"/><path d="M10 26 Q21 19 31 30 Q21 40 10 26Z" fill="#FFD600"/><circle cx="39" cy="10" r="1.5" fill="#FFD600"/>
-    </svg>
+    <img src="/favicon.svg" width={size} height={size} alt="" className={className} />
   );
 }
 
@@ -35,7 +26,7 @@ export function LogoMark({ size = 32, variant = "gradient" }: { size?: number; v
       // The official tile radius is 22% of the tile edge.
       style={{ width: size, height: size, borderRadius: Math.round(size * 0.22), color: PAPER }}
     >
-      <VisitorMark size={size * 0.62} />
+      <VisitorMark size={size * 0.95} />
     </span>
   );
 }
