@@ -49,8 +49,9 @@ jobs:
       - uses: docker/build-push-action@v6
         with:
           context: .
+          no-cache: true
           push: true
           platforms: linux/amd64
-          tags: ghcr.io/bypssd/pelikano:0.3.28,ghcr.io/bypssd/pelikano:latest
-          build-args: VERSION=0.3.28-pelikano
+          tags: ghcr.io/bypssd/pelikano:0.3.28-brand2
+          build-args: VERSION=0.3.28-pelikano-brand2
           labels: org.opencontainers.image.source=https://github.com/bypssd/pelikano
